@@ -756,3 +756,95 @@ caption {
     height: auto;
     margin: 0 auto;
 }
+/* Services Pricing Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px auto;
+    background-color: #FFFAF5;
+}
+
+caption {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px;
+    color: #493F38;
+}
+
+th {
+    background-color: #777E5F;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    border: 1px solid #B79B70;
+    padding: 12px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #F0EBE3;
+}
+
+/* Contact Form */
+
+form {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #FFFAF5;
+    border: 1px solid #B79B70;
+    border-radius: 8px;
+}
+
+form label {
+    font-weight: bold;
+    color: #493F38;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #B79B70;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+form button {
+    background-color: #777E5F;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #493F38;
+}
+
+/* Mobile Table and Form */
+
+@media screen and (max-width: 760px) {
+    table {
+        font-size: 14px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        overflow-wrap: anywhere;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
