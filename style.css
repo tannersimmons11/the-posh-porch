@@ -843,7 +843,46 @@ form button:hover {
         padding: 8px;
         overflow-wrap: anywhere;
     }
+/* Shop Collection Cards */
 
+.collections {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin: 25px auto;
+    max-width: 1000px;
+}
+
+.collection-card {
+    background-color: #FFFAF5;
+    border: 1px solid #B79B70;
+    border-radius: 6px;
+    padding: 15px;
+    text-align: center;
+}
+
+.collection-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.collection-card h2 {
+    font-size: 20px;
+    color: #493F38;
+}
+
+.collection-card p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+@media screen and (max-width: 760px) {
+    .collections {
+        grid-template-columns: 1fr;
+    }
+}
     form {
         padding: 15px;
     }
