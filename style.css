@@ -887,13 +887,15 @@ form button:hover {
         padding: 15px;
     }
 }
-/* Improve heading and text readability */
-.story-content h1,
-.story-content h2,
-.story-content h3 {
+/* Improve text contrast on content pages */
+.story-content {
+    background-color: #FFFAF5;
     color: #493F38;
 }
 
+.story-content h1,
+.story-content h2,
+.story-content h3,
 .story-content p,
 .story-content li,
 .story-content label {
