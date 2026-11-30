@@ -901,3 +901,7 @@ form button:hover {
 .story-content label {
     color: #493F38;
 }
+/* Improve homepage heading readability */
+.hero-content h1 {
+    color: #493F38;
+}
